@@ -80,7 +80,7 @@ python aaa.py
 
 ### Run the EXE version
 
-Download the executable from the **Releases** section and run it on Windows.
+Download the executable from the **dist** folder and run it on Windows.
 
 ---
 
