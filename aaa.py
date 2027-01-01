@@ -79,7 +79,7 @@ def play_round():
         elif result == "HIGH":
             print("[SYSTEM] TOO HIGH.")
         else:
-            score = attempts_left + 1
+            score = max_attempts - attempts_left
             print("\n" + "*" * 44)
             print("             ACCESS GRANTED")
             print(f"       You found {answer} in {score} attempt(s)!")
